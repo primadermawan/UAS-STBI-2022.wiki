@@ -14,4 +14,7 @@ Dataset Gamatutor merupakan kumpulan tutorial dengan materi yang banyak. Kami be
 ## Metode
 Metode yang akan kami gunakan adalah metode pre-processing data, Inverted index, dan kemudian metode retrieval menggunakan Vector Space Model.
 ### Pre-processing data
-Tahap ini dapat diilustrasikan pada gambar di bawah ini:<br>
+Tahap ini dapat diilustrasikan pada gambar di bawah ini:<br><img width="701" alt="Screenshot 2022-12-14 at 14 16 34" src="https://user-images.githubusercontent.com/66414734/207530496-0dfd1518-5eb0-4362-9766-4245658175fc.png"><br>Proses case folding adalah proses untuk menyeragamkan huruf yang ada pada teks ke dalam huruf kecil. Selanjutnya adalah Tokenizing adalah proses untuk memisahkan kata dari string ke dalam string-string yang berisi satu kata. Selanjutnya adalah Stemming yaitu mengubah kata menjadi kata dasar dengan menggunakan [sastrawi](https://github.com/sastrawi/sastrawi/). 
+### Inverted Index
+Indexing yang kami lakukan adalah dengan menggunakan inverted index. Kami menggunakan basis data mysql untuk menyimpan inverted index. Desain basis data yang kami buat dapat dilihat pada gambar di bawah ini:<br>
+<img width="1214" alt="Screenshot 2022-11-29 at 23 06 40" src="https://user-images.githubusercontent.com/66414734/207531500-20e89261-e4a0-47ab-b68c-c26a68d41f2c.png"><br>Pada basis data di atas, dapat dilihat terdapat tabel inverted index yang menyimpan semua token dipasangkan dengan ID dokumen dan dengan koordinat x dan y.
